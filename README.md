@@ -2,6 +2,8 @@
 
 Simulations of core OS algorithms (CPU scheduling, file and memory allocation, deadlock avoidance, page replacement and synchronisation), written in Java, C++ and Python for Operating Systems lab work.
 
+Operating Systems group project.
+
 | Topic | Algorithm | File |
 |---|---|---|
 | CPU scheduling | FCFS (with CPU idle handling) | `FCFSScheduling.java` |
